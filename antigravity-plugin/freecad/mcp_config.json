@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "freecad": {
+      "command": "freecad-mcp",
+      "args": ["--mode", "auto"],
+      "env": {
+        "FREECAD_MCP_MODE": "auto"
+      }
+    }
+  }
+}
